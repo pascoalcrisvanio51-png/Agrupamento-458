@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscrições | Agrupamento 458 — S. Lucas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/inscricoes.css">
+</head>
+<body>
+
+  
+  <header class="topbar">
+    <div class="wrap">
+      <a class="marca" href="index.html">
+        <div class="marca-logo">458</div>
+        <div class="marca-texto">Agrupamento 458<span>S. Lucas</span></div>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="historia.html">Nossa História</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="contactos.html">Contactos</a>
+      </nav>
+      <a class="btn-inscricao" href="inscricoes.html" aria-current="page">Inscreve-te</a>
+    </div>
+  </header>
+
+
+  <section class="pagina-hero-jovem">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="wrap hero-conteudo">
+      <span class="badge-jovem">
+        <span class="pulso"></span> Inscrições abertas · 2026
+      </span>
+      <h1>Vamos começar <em>a tua aventura!</em></h1>
+      <p>Preenche os dados abaixo — leva menos de 5 minutos. Qualquer dúvida, a nossa equipa está por perto para ajudar.</p>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>+120</strong>
+          <span>Jovens ativos</span>
+        </div>
+        <div class="stat">
+          <strong>6</strong>
+          <span>Ramos</span>
+        </div>
+        <div class="stat">
+          <strong>5 min</strong>
+          <span>Para inscrever</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="seccao-form">
+    <div class="wrap">
+      <div class="form-envolucro">
+
+       
+        <div class="progresso-wrap">
+          <div class="progresso-info">
+            <span id="progresso-passo">Passo 1 de 4</span>
+            <span id="progresso-pct">0%</span>
+          </div>
+          <div class="progresso-barra">
+            <div class="progresso-fill" id="progresso-fill"></div>
+          </div>
+        </div>
+
+        <div class="cartao-form">
+
+          <div class="aviso-config">
+            <strong>ℹ Antes de publicar:</strong> submete este formulário uma vez de teste depois de publicares o site — o Formspree envia um email de confirmação no primeiro envio que precisas de aprovar.
+          </div>
+
+          <form action="https://formspree.io/f/xppzkery" method="POST" id="form-inscricao" novalidate>
+
+            
+            <fieldset class="passo-bloco" data-passo="1">
+              <legend class="passo">
+                <div class="passo-numero">1</div>
+                <div>
+                  <p class="passo-titulo">Quem és tu</p>
+                  <p class="passo-sub">Os teus dados básicos</p>
+                </div>
+              </legend>
+
+              <div class="campo-duplo">
+                <div class="campo">
+                  <label for="nome">Nome completo</label>
+                  <input type="text" id="nome" name="nome" placeholder="O teu nome completo" required>
+                  <span class="erro-campo"></span>
+                </div>
+                <div class="campo">
+                  <label for="nascimento">Data de nascimento</label>
+                  <input type="date" id="nascimento" name="data_nascimento" required>
+                  <span class="erro-campo"></span>
+                </div>
+              </div>
+
+              <div class="campo">
+                <label>Qual ramo é o teu? 🧭</label>
+                <div class="ramos-grelha">
+                  <label class="ramo-opcao">
+                    <input type="radio" name="ramo" value="Castores (2-4 anos)" required>
+                    <span class="ramo-cartao">
+                      <span class="ramo-emoji">🦫</span>
+                      <span class="ramo-nome">Castores<span class="ramo-idade">2 a 4 anos</span></span>
+                    </span>
+                  </label>
+                  <label class="ramo-opcao">
+                    <input type="radio" name="ramo" value="Lobitos (5-10 anos)">
+                    <span class="ramo-cartao">
+                      <span class="ramo-emoji">🐺</span>
+                      <span class="ramo-nome">Lobitos<span class="ramo-idade">5 a 10 anos</span></span>
+                    </span>
+                  </label>
+                  <label class="ramo-opcao">
+                    <input type="radio" name="ramo" value="Exploradores Juniores (11-13 anos)">
+                    <span class="ramo-cartao">
+                      <span class="ramo-emoji">🏔️</span>
+                      <span class="ramo-nome">Exploradores Juniores<span class="ramo-idade">11 a 13 anos</span></span>
+                    </span>
+                  </label>
+                  <label class="ramo-opcao">
+                    <input type="radio" name="ramo" value="Exploradores Seniores (14-17 anos)">
+                    <span class="ramo-cartao">
+                      <span class="ramo-emoji">🧭</span>
+                      <span class="ramo-nome">Exploradores Seniores<span class="ramo-idade">14 a 17 anos</span></span>
+                    </span>
+                  </label>
+                  <label class="ramo-opcao">
+                    <input type="radio" name="ramo" value="Caminheiros (+18 anos)">
+                    <span class="ramo-cartao">
+                      <span class="ramo-emoji">🚩</span>
+                      <span class="ramo-nome">Caminheiros<span class="ramo-idade">+18 anos</span></span>
+                    </span>
+                  </label>
+                  <label class="ramo-opcao">
+                    <input type="radio" name="ramo" value="Chefe ou candidato a dirigente (+24 anos)">
+                    <span class="ramo-cartao">
+                      <span class="ramo-emoji">🎖️</span>
+                      <span class="ramo-nome">Chefe / Dirigente<span class="ramo-idade">+24 anos</span></span>
+                    </span>
+                  </label>
+                </div>
+                <span class="erro-campo"></span>
+              </div>
+            </fieldset>
+
+            
+            <fieldset class="passo-bloco" data-passo="2">
+              <legend class="passo">
+                <div class="passo-numero">2</div>
+                <div>
+                  <p class="passo-titulo">Contacto da família</p>
+                  <p class="passo-sub">Para falarmos com o encarregado de educação</p>
+                </div>
+              </legend>
+
+              <div class="campo-duplo">
+                <div class="campo">
+                  <label for="responsavel">Nome do encarregado de educação</label>
+                  <input type="text" id="responsavel" name="encarregado" required>
+                  <span class="erro-campo"></span>
+                </div>
+                <div class="campo">
+                  <label for="telefone">Contacto telefónico</label>
+                  <input type="tel" id="telefone" name="telefone" placeholder="9XX XXX XXX" required>
+                  <span class="erro-campo"></span>
+                </div>
+              </div>
+
+              <div class="campo">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                <span class="erro-campo"></span>
+              </div>
+            </fieldset>
+
+            
+            <fieldset class="passo-bloco" data-passo="3">
+              <legend class="passo">
+                <div class="passo-numero">3</div>
+                <div>
+                  <p class="passo-titulo">Documentos</p>
+                  <p class="passo-sub">Identificação do candidato</p>
+                </div>
+              </legend>
+
+              <div class="campo">
+                <label for="bi-numero">Número do Bilhete de Identidade</label>
+                <input type="text" id="bi-numero" name="numero_bi" placeholder="Ex: 003456789LA042" required>
+                <span class="erro-campo"></span>
+              </div>
+            </fieldset>
+
+            
+            <fieldset class="passo-bloco" data-passo="4">
+              <legend class="passo">
+                <div class="passo-numero">4</div>
+                <div>
+                  <p class="passo-titulo">Caminho de fé</p>
+                  <p class="passo-sub">Quais sacramentos já recebeste?</p>
+                </div>
+              </legend>
+
+              <div class="campo">
+                <div class="sacramentos-chips">
+                  <label class="chip-opcao">
+                    <input type="checkbox" name="sacramentos" value="Batismo">
+                    <span class="chip"> Batismo</span>
+                  </label>
+                  <label class="chip-opcao">
+                    <input type="checkbox" name="sacramentos" value="Primeira Eucaristia">
+                    <span class="chip"> Primeira Eucaristia</span>
+                  </label>
+                  <label class="chip-opcao">
+                    <input type="checkbox" name="sacramentos" value="Crisma">
+                    <span class="chip"> Crisma</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="campo">
+                <label for="mensagem">Algo mais que devamos saber? <small>(opcional)</small></label>
+                <textarea id="mensagem" name="observacoes" placeholder="Alergias, condições de saúde, ou qualquer informação relevante"></textarea>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="btn-enviar-jovem">
+              <span>Enviar inscrição</span>
+              <span class="btn-emoji"></span>
+            </button>
+            <p class="nota-envio">
+              <span class="check">✓</span> Vamos entrar em contacto assim que recebermos a tua inscrição.
+            </p>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <div class="modal-sucesso" id="modal-sucesso">
+    <div class="modal-conteudo">
+      <div class="modal-icone"></div>
+      <h2>Inscrição enviada!</h2>
+      <p>Recebemos os teus dados. A nossa equipa vai entrar em contacto muito em breve.</p>
+      <button type="button" id="fechar-modal">Fechar</button>
+    </div>
+  </div>
+
+  
+  <footer>
+    <div class="wrap">
+      <div class="rodape-grelha">
+        <div>
+          <h4>Agrupamento 458 · S. Lucas</h4>
+          <p>Parte do movimento escutista católico de Angola, ligado à AECA.</p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <a href="historia.html">Nossa História</a>
+          <a href="galeria.html">Galeria</a>
+        </div>
+        <div>
+          <h4>Participar</h4>
+          <a href="inscricoes.html">Inscrições</a>
+          <a href="contactos.html">Contactos</a>
+        </div>
+      </div>
+      <p class="rodape-baixo">© <span id="ano"></span> Agrupamento 458 — S. Lucas.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    
+    const form = document.getElementById('form-inscricao');
+    const fill = document.getElementById('progresso-fill');
+    const pct = document.getElementById('progresso-pct');
+    const passoLabel = document.getElementById('progresso-passo');
+
+    const totalObrigatorios = ['nome','nascimento','responsavel','telefone','email','bi-numero'];
+
+    function atualizarProgresso() {
+      let preenchidos = 0;
+
+      totalObrigatorios.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && el.value.trim() !== '') preenchidos++;
+      });
+
+      const ramo = form.querySelector('input[name="ramo"]:checked');
+      if (ramo) preenchidos++;
+
+      const total = totalObrigatorios.length + 1; // +1 = ramo
+      const porcentagem = Math.round((preenchidos / total) * 100);
+
+      fill.style.width = porcentagem + '%';
+      pct.textContent = porcentagem + '%';
+
+      let passoAtual = 1;
+      if (preenchidos >= 3) passoAtual = 2;
+      if (preenchidos >= 5) passoAtual = 3;
+      if (preenchidos >= 7) passoAtual = 4;
+
+      passoLabel.textContent = `Passo ${passoAtual} de 4`;
+    }
+
+    form.addEventListener('input', atualizarProgresso);
+    form.addEventListener('change', atualizarProgresso);
+
+    
+    form.querySelectorAll('input, textarea').forEach(el => {
+      el.addEventListener('blur', () => {
+        const campo = el.closest('.campo');
+        if (!campo) return;
+        const erro = campo.querySelector('.erro-campo');
+
+        if (el.required && el.value.trim() === '') {
+          campo.classList.add('campo-erro');
+          if (erro) erro.textContent = 'Este campo é obrigatório.';
+        } else {
+          campo.classList.remove('campo-erro');
+          if (erro) erro.textContent = '';
+        }
+      });
+
+      el.addEventListener('input', () => {
+        const campo = el.closest('.campo');
+        if (campo && campo.classList.contains('campo-erro') && el.value.trim() !== '') {
+          campo.classList.remove('campo-erro');
+          const erro = campo.querySelector('.erro-campo');
+          if (erro) erro.textContent = '';
+        }
+      });
+    });
+
+    
+    const modal = document.getElementById('modal-sucesso');
+    document.getElementById('fechar-modal').addEventListener('click', () => {
+      modal.classList.remove('ativo');
+    });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const btn = form.querySelector('.btn-enviar-jovem');
+      btn.classList.add('a-enviar');
+      btn.querySelector('span').textContent = 'A enviar...';
+
+      try {
+        const resposta = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (resposta.ok) {
+          modal.classList.add('ativo');
+          form.reset();
+          atualizarProgresso();
+        } else {
+          alert('Ocorreu um erro. Tenta novamente, por favor.');
+        }
+      } catch (err) {
+        alert('Não foi possível enviar. Verifica a tua ligação.');
+      } finally {
+        btn.classList.remove('a-enviar');
+        btn.querySelector('span').textContent = 'Enviar inscrição';
+      }
+    });
+  </script>
+
+</body>
+</html>

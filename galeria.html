@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria | Agrupamento 458 — S. Lucas</title>
+  <meta name="description" content="Galeria de fotos do Agrupamento de Escuteiros 458-S. Lucas: acampamentos, atividades de ramo, celebrações e serviço comunitário.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/galeria.css">
+</head>
+<body>
+
+  <!-- ===== TOPBAR ===== -->
+  <header class="topbar">
+    <div class="wrap">
+      <a class="marca" href="index.html">
+        <div class="marca-logo">458</div>
+        <div class="marca-texto">
+          Agrupamento 458
+          <span>S. Lucas</span>
+        </div>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="historia.html">Nossa História</a>
+        <a href="galeria.html" aria-current="page">Galeria</a>
+        <a href="contactos.html">Contactos</a>
+      </nav>
+      <a class="btn-inscricao" href="inscricoes.html">Inscreve-te</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="galeria-hero">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="wrap hero-conteudo">
+      <p class="hero-eyebrow">
+        <span class="pulso"></span> Momentos do agrupamento
+      </p>
+      <h1>A familia 458 <em>em imagens</em></h1>
+      <p class="hero-descricao">Acampamentos, atividades de ramo, celebrações e serviço comunitário — um retrato do dia a dia do 458-S. Lucas.</p>
+    </div>
+  </section>
+
+  
+  <section class="filtros-seccao">
+    <div class="wrap">
+      <div class="filtros" role="tablist" aria-label="Filtrar galeria por categoria">
+        <button class="filtro ativo" data-filtro="todos" role="tab" aria-selected="true">
+          <span class="filtro-emoji"></span> Todos
+        </button>
+        <button class="filtro" data-filtro="acampamentos" role="tab" aria-selected="false">
+          <span class="filtro-emoji"></span> Acampamentos
+        </button>
+        <button class="filtro" data-filtro="atividades" role="tab" aria-selected="false">
+          <span class="filtro-emoji"></span> Atividades
+        </button>
+        <button class="filtro" data-filtro="celebracoes" role="tab" aria-selected="false">
+          <span class="filtro-emoji"></span> Celebrações
+        </button>
+        <button class="filtro" data-filtro="servico" role="tab" aria-selected="false">
+          <span class="filtro-emoji"></span> Serviço
+        </button>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="galeria-seccao">
+    <div class="wrap">
+      <div class="galeria-grelha" id="galeria">
+
+        
+        <figure class="foto" data-categoria="acampamentos">
+          <img src="img/galeria-1.jpg" alt="Acampamento de verão do agrupamento" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> AGRUPAMENTO 458!</span>
+            <h3>IIª SECÇÃO_LOBITOS</h3>
+          </figcaption>
+        </figure>
+
+        <figure class="foto" data-categoria="acampamentos">
+          <img src="img/galeria-2.jpg" alt="Acampamento de ramo" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> AGRUPAMENTO 458!</span>
+            <h3>IIIª SECÇÃO_EXPLORADORES-JUNIORES</h3>
+          </figcaption>
+        </figure>
+
+        
+        <figure class="foto" data-categoria="atividades">
+          <img src="img/galeria-3.jpg" alt="Atividade de campo" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> AGRUPAMENTO 458!</span>
+            <h3>Vª SECÇÃO_CLÃ(CAMINHEIROS)</h3>
+          </figcaption>
+        </figure>
+
+        <figure class="foto" data-categoria="atividades">
+          <img src="img/galeria-4.jpg" alt="Técnicas escutistas" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat">AGRUPAMENTO 458!</span>
+            <h3>Técnicas Escutistas</h3>
+          </figcaption>
+        </figure>
+
+        
+        <figure class="foto" data-categoria="celebracoes">
+          <img src="img/galeria-5.jpg" alt="Missa do agrupamento" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> Celebração</span>
+            <h3>Missa do Agrupamento</h3>
+          </figcaption>
+        </figure>
+
+        <figure class="foto" data-categoria="celebracoes">
+          <img src="img/galeria-6.jpg" alt="Promessa escutista" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> Celebração</span>
+            <h3>Promessa Escutista</h3>
+          </figcaption>
+        </figure>
+
+        
+        <figure class="foto" data-categoria="servico">
+          <img src="img/galeria-7.jpg" alt="Serviço à comunidade" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> Serviço</span>
+            <h3>Serviço à Comunidade</h3>
+          </figcaption>
+        </figure>
+
+        <figure class="foto" data-categoria="servico">
+          <img src="img/galeria-8.jpg" alt="Ação de solidariedade" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> Serviço</span>
+            <h3>Ação Solidária</h3>
+          </figcaption>
+        </figure>
+
+        
+        <figure class="foto" data-categoria="acampamentos">
+          <img src="img/galeria-9.jpg" alt="Fogueira de acampamento" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> Acampamento</span>
+            <h3>Fogueira de Campo</h3>
+          </figcaption>
+        </figure>
+
+        
+        <figure class="foto" data-categoria="atividades">
+          <img src="img/galeria-10.jpg" alt="Atividade de ar livre" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> Atividade</span>
+            <h3>Vida ao Ar Livre</h3>
+          </figcaption>
+        </figure>
+
+        
+        <figure class="foto" data-categoria="celebracoes">
+          <img src="img/galeria-11.jpg" alt="Festa do agrupamento" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> Celebração</span>
+            <h3>Festa do Agrupamento</h3>
+          </figcaption>
+        </figure>
+
+        
+        <figure class="foto" data-categoria="servico">
+          <img src="img/galeria-12.jpg" alt="Serviço comunitário" loading="lazy">
+          <figcaption class="foto-info">
+            <span class="foto-cat"> Serviço</span>
+            <h3>Serviço Comunitário</h3>
+          </figcaption>
+        </figure>
+
+      </div>
+
+      
+      <p class="galeria-vazia" id="galeria-vazia" hidden>
+        Ainda não há fotos nesta categoria.
+      </p>
+    </div>
+  </section>
+
+  
+  <section class="cta-final">
+    <div class="hero-blob hero-blob-3"></div>
+    <div class="wrap cta-conteudo">
+      <div class="cta-texto">
+        <p class="eyebrow eyebrow-claro">Junta-te a nós</p>
+        <h2>Queres viver momentos como estes?</h2>
+        <p>As inscrições estão abertas. Vem fazer parte da nossa história.</p>
+      </div>
+      <a class="btn-primario btn-claro" href="inscricoes.html">
+        Inscrever-me agora
+        <span class="seta">→</span>
+      </a>
+    </div>
+  </section>
+
+  
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização de imagem">
+    <button class="lightbox-fechar" id="lightbox-fechar" aria-label="Fechar">✕</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Anterior">‹</button>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Próxima">›</button>
+
+    <figure class="lightbox-conteudo">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-legenda"></figcaption>
+    </figure>
+
+    <p class="lightbox-contador" id="lightbox-contador"></p>
+  </div>
+
+  
+  <footer>
+    <div class="wrap">
+      <div class="rodape-grelha">
+        <div>
+          <h4>Agrupamento 458 · S. Lucas</h4>
+          <p>Parte do movimento escutista católico de Angola, ligado à AECA.</p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <a href="historia.html">Nossa História</a>
+          <a href="escutismo-angola.html">Escutismo em Angola</a>
+          <a href="aea-aeca.html">AEA e AECA</a>
+          <a href="galeria.html">Galeria</a>
+        </div>
+        <div>
+          <h4>Participar</h4>
+          <a href="inscricoes.html">Inscrições</a>
+          <a href="contactos.html">Contactos</a>
+        </div>
+      </div>
+      <p class="rodape-baixo">© <span id="ano"></span> Agrupamento 458 — S. Lucas.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    
+    const filtros = document.querySelectorAll('.filtro');
+    const fotos = document.querySelectorAll('.foto');
+    const mensagemVazia = document.getElementById('galeria-vazia');
+
+    filtros.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filtro = btn.dataset.filtro;
+
+        filtros.forEach(f => {
+          f.classList.remove('ativo');
+          f.setAttribute('aria-selected', 'false');
+        });
+        btn.classList.add('ativo');
+        btn.setAttribute('aria-selected', 'true');
+
+        let visiveis = 0;
+
+        fotos.forEach(foto => {
+          const cat = foto.dataset.categoria;
+          const mostrar = (filtro === 'todos' || cat === filtro);
+
+          if (mostrar) {
+            foto.classList.remove('oculta');
+            foto.classList.add('aparecer');
+            visiveis++;
+            setTimeout(() => foto.classList.remove('aparecer'), 500);
+          } else {
+            foto.classList.add('oculta');
+          }
+        });
+
+        mensagemVazia.hidden = visiveis > 0;
+      });
+    });
+
+    
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxLegenda = document.getElementById('lightbox-legenda');
+    const lightboxContador = document.getElementById('lightbox-contador');
+    const btnFechar = document.getElementById('lightbox-fechar');
+    const btnPrev = document.getElementById('lightbox-prev');
+    const btnNext = document.getElementById('lightbox-next');
+
+    let indiceAtual = 0;
+    let listaVisivel = [];
+
+    function atualizarListaVisivel() {
+      listaVisivel = Array.from(fotos).filter(f => !f.classList.contains('oculta'));
+    }
+
+    function abrirLightbox(foto) {
+      atualizarListaVisivel();
+      indiceAtual = listaVisivel.indexOf(foto);
+      mostrarImagem();
+      lightbox.classList.add('ativo');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function mostrarImagem() {
+      const foto = listaVisivel[indiceAtual];
+      if (!foto) return;
+
+      const img = foto.querySelector('img');
+      const titulo = foto.querySelector('h3').textContent;
+      const cat = foto.querySelector('.foto-cat').textContent;
+
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightboxLegenda.innerHTML = `<strong>${titulo}</strong><span>${cat}</span>`;
+      lightboxContador.textContent = `${indiceAtual + 1} / ${listaVisivel.length}`;
+    }
+
+    function fecharLightbox() {
+      lightbox.classList.remove('ativo');
+      document.body.style.overflow = '';
+    }
+
+    function anterior() {
+      indiceAtual = (indiceAtual - 1 + listaVisivel.length) % listaVisivel.length;
+      mostrarImagem();
+    }
+
+    function proxima() {
+      indiceAtual = (indiceAtual + 1) % listaVisivel.length;
+      mostrarImagem();
+    }
+
+    fotos.forEach(foto => {
+      foto.addEventListener('click', () => abrirLightbox(foto));
+    });
+
+    btnFechar.addEventListener('click', fecharLightbox);
+    btnPrev.addEventListener('click', anterior);
+    btnNext.addEventListener('click', proxima);
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) fecharLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox.classList.contains('ativo')) return;
+      if (e.key === 'Escape') fecharLightbox();
+      if (e.key === 'ArrowLeft') anterior();
+      if (e.key === 'ArrowRight') proxima();
+    });
+
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visivel');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.foto').forEach(el => {
+      el.classList.add('animar');
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
