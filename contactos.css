@@ -1,0 +1,248 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #f7f8f5;
+    color: #26243e;
+    line-height: 1.8;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin: auto;
+}
+
+.hero-contactos {
+    padding: 110px 0;
+    background: linear-gradient(135deg, #f7f8f5, #edf5ef);
+    text-align: center;
+}
+
+.tag {
+    display: inline-block;
+    padding: 10px 18px;
+    background: white;
+    border-radius: 999px;
+    font-weight: 700;
+    color: #0e145e;
+    margin-bottom: 25px;
+}
+
+.hero-contactos h1 {
+    font-family: 'Fraunces', serif;
+    font-size: 4rem;
+    line-height: 1.2;
+    color: #0c0051;
+    margin-bottom: 25px;
+}
+
+.hero-contactos p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+.contactos {
+    padding: 90px 0;
+}
+
+.secao-titulo {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.secao-titulo h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 2.5rem;
+    color: #27174a;
+    margin-bottom: 12px;
+}
+
+.secao-titulo p {
+    color: #626078;
+    font-size: 1rem;
+}
+
+.contactos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.contacto-card {
+    padding: 35px 25px;
+    background: white;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .06);
+    transition: .3s;
+}
+
+.contacto-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .1);
+}
+
+.contacto-card h3 {
+    color: #171b4a;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.contacto-card p {
+    color: #626078;
+    margin-bottom: 20px;
+    font-size: .95rem;
+}
+
+.contacto-card a {
+    display: inline-block;
+    color: #5261b7;
+    font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contacto-card a:hover {
+    color: #171b4a;
+    text-decoration: underline;
+}
+
+.redes-sociais {
+    padding: 90px 0;
+    background: white;
+}
+
+.redes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.rede-card {
+    padding: 35px 25px;
+    background: #f7f8f5;
+    border-radius: 25px;
+    text-align: center;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.rede-card:hover {
+    transform: translateY(-8px);
+    background: #edf5ef;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .07);
+}
+
+.rede-card h3 {
+    color: #171b4a;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.rede-card p {
+    color: #626078;
+    font-size: .95rem;
+}
+
+.localizacao {
+    padding: 90px 0;
+}
+
+.mapa {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .1);
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: none;
+}
+
+.btn-mapa {
+    display: block;
+    width: fit-content;
+    margin: 30px auto 0;
+    padding: 14px 28px;
+    background: #211b59;
+    color: white;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn-mapa:hover {
+    background: #5261b7;
+    transform: translateY(-3px);
+}
+
+footer {
+    background: #141237;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 900px) {
+    .contactos-grid,
+    .redes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-contactos h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-contactos {
+        padding: 75px 0;
+    }
+
+    .hero-contactos h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero-contactos p {
+        font-size: 1rem;
+    }
+
+    .contactos,
+    .redes-sociais,
+    .localizacao {
+        padding: 65px 0;
+    }
+
+    .secao-titulo h2 {
+        font-size: 2rem;
+    }
+
+    .contactos-grid,
+    .redes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contacto-card,
+    .rede-card {
+        padding: 28px 22px;
+    }
+
+    .mapa {
+        height: 300px;
+    }
+}
