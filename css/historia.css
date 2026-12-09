@@ -1,0 +1,297 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #f7f8f5;
+    color: #26243e;
+    line-height: 1.8;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin: auto;
+}
+
+.hero {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #f7f8f5, #edf5ef);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.tag {
+    display: inline-block;
+    padding: 10px 18px;
+    background: white;
+    border-radius: 999px;
+    font-weight: 700;
+    color: #0e145e;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: 4rem;
+    line-height: 1.1;
+    color: #0c0051;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    max-width: 600px;
+}
+
+.hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.hero-badges span {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 999px;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .05);
+}
+
+.hero-imagem img {
+    width: 100%;
+    max-width: 450px;
+    display: block;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .12);
+}
+
+.historia {
+    padding: 90px 0;
+}
+
+.historia h2,
+.chefes h2,
+.conquistas h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 2.5rem;
+    color: #27174a;
+    margin-bottom: 25px;
+}
+
+.historia p {
+    margin-bottom: 20px;
+}
+
+.destaque {
+    background: white;
+    padding: 25px;
+    margin: 30px 0;
+    border-left: 6px solid #281f5c;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .06);
+}
+
+.chefes {
+    padding: 90px 0;
+    background: white;
+}
+
+.chefes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.chefe-card {
+    padding: 30px;
+    background: #f7f8f5;
+    border-radius: 25px;
+    text-align: center;
+    transition: .3s;
+    overflow: hidden;
+}
+
+.chefe-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
+}
+
+.chefe-imagem {
+    width: 190px;
+    height: 190px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #e8e9ef;
+}
+
+.chefe-imagem img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.chefe-card h3 {
+    margin-bottom: 10px;
+    color: #171b4a;
+    font-size: 1.2rem;
+}
+
+.chefe-card p {
+    color: #55536a;
+    font-size: .95rem;
+}
+
+.conquistas {
+    padding: 90px 0;
+}
+
+.conquistas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .06);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.aniversario {
+    padding: 120px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #1a174a, #2a2787);
+    color: white;
+}
+
+.aniversario h2 {
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.aniversario h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 3rem;
+    margin-bottom: 25px;
+}
+
+.numero {
+    font-family: 'Fraunces', serif;
+    font-size: 7rem;
+    font-weight: 900;
+    margin: 30px 0;
+}
+
+.mote {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+footer {
+    background: #141237;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media (max-width: 900px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .hero-imagem {
+        order: -1;
+    }
+
+    .hero-badges {
+        justify-content: center;
+    }
+
+    .chefes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-badges span {
+        font-size: .85rem;
+    }
+
+    .historia,
+    .chefes,
+    .conquistas {
+        padding: 65px 0;
+    }
+
+    .historia h2,
+    .chefes h2,
+    .conquistas h2 {
+        font-size: 2rem;
+    }
+
+    .chefes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chefe-card {
+        padding: 25px;
+    }
+
+    .chefe-imagem {
+        width: 200px;
+        height: 200px;
+    }
+
+    .aniversario {
+        padding: 80px 0;
+    }
+
+    .aniversario h3 {
+        font-size: 2rem;
+    }
+
+    .numero {
+        font-size: 5rem;
+    }
+}
